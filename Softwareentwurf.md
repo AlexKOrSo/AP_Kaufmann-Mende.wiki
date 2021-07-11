@@ -14,6 +14,6 @@ Zur Umsetzung werden einige Klassen deklariert.
 1. Sollen Bilder kategorisiert werden, werden Details in einzelnen Instanzen der `CateogrizedIamge`-Klasse  abgelegt, die anschließend bewertet werden.
 2. Wird das Modell neu trainiert, wird für jede Kategorie eine Instanz von `Dataset` erzeugt, welche eine Kategorie sowie die einzelnen Image-IDs der Onlinedatenbank beinhaltet. Mittels statischer Methoden aus der AWSSDK werden die Bilder heruntergeladen, in Anlehung an das fertige Python-Script. Diese werden dann mittels der vom Visual-Studio-Modell-Builder erzeugten Klasse `ModelBuilder` genutzt, um ein neues Modell zu trainiern.
 
-`ModelInput`, `ModelOutput`, `ConsumModel` und `ModelBuilder` werden von Visual Studio Modell-Builder erstellt.
+`ModelInput`, `ModelOutput`, `ConsumeModel` und `ModelBuilder` werden von Visual Studio Modell-Builder erstellt.
 ![Klassendiagramm](https://www.plantuml.com/plantuml/png/bLBBRi8m4BpdAwoS4f4SUaK8YOAgHY8KjVp0Dju6guwDOgSlnB_Ns0bkZ3WqbyWxixCpQrSSb28hqA1G7oDYliaMzBvOgIbHkcMYziKrl28FwYLy5HeRK-su78gMEERPqWOQ79KTziO4TTg9GcYh_Ojb3CnqkcALPb90-prpKEP-SzTVepP-R_IkcTAp4RrFcwJZOn0x8zUH_z-H1Vj9erDKkPtBJy4bq184rDZskpyg3PfL9q9xUC7v0-Ee4Zl8Xd7Ay-nWflcSJEWR4kT-q-vjNZUUejvLAIdo-uvnEbYw65w2nbgsx0TfqHZBnyXTAjA5VnFsdVZJUVJeqlCyceH2IUhdF-xAzKvAhepw9SYsbHKgrTE7DOGoSojUmZi-e-guLZRtTfILV4X6WxI5E7JkwGV0KwS7v0-qb49r3Lg6nq8p9Dx49Cz9V1VxJBy0 "Klassendiagramm")
 
