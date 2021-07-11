@@ -2,6 +2,7 @@ Umgesetzt werden soll eine C#-(Konsolen)anwendung zur Kategorisierung von Bilder
 Das Modelltraining erfolgt im Entwicklungsprozess und wird mit ausgeliefert, kann aber auch vom User erneut durchgeführt werden.
 
 Für das Training wird die AutoML-Funktionalität in der ML.NET-Erweiterung genutzt. Diese wählt automatisch den besten Algorithmus für das Training aus. 
+![Activity_and_Usecase](https://www.plantuml.com/plantuml/png/JOun2i9054JxVueXVGfp00bQ2pOUuBixneNDBlpzmKAykr51xGRcFMR6vcg-p5aoBmwli3HT7J4PWwTQH8DNGtTgj0xQi0PvTLgcJ1ojJgRpZBi0IsFGHdIxb2CDPzveplBnzfj_v50ZSuQRff9eNsYGXwmJwFljM_dbGKQMk5vz0W00 "Activity_and_Usecase")
 
 Insgesamt kann der User unterschiedliche Funktionalitäten nutzen:
 * Vorgegebene Bilder kategorisieren und die Ergebnisse in einer HTML-Datei ausgeben lassen
