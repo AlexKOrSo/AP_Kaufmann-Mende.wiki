@@ -9,7 +9,7 @@ Insgesamt kann der User unterschiedliche Funktionalitäten nutzen:
 ![Activity_and_Usecase](https://www.plantuml.com/plantuml/png/JOun2i9054JxVueXVGfp00bQ2pOUuBixneNDBlpzmKAykr51xGRcFMR6vcg-p5aoBmwli3HT7J4PWwTQH8DNGtTgj0xQi0PvTLgcJ1ojJgRpZBi0IsFGHdIxb2CDPzveplBnzfj_v50ZSuQRff9eNsYGXwmJwFljM_dbGKQMk5vz0W00 "Activity_and_Usecase")
 
 ***
-
+Dies soll über folgenden Ablauf realisiert werden: Der Nutzer kann nach der Prüfung einer Config-Datei im "Hauptmenü" auswählen, ob er Bilder kategorisieren möchte oder das Modell neu trainiert werden soll. Er wird durch die einzelnen Programmschritte geführt.
 ![Activity_and_Usecase-1](https://www.plantuml.com/plantuml/png/RP5BJiCm48RtFiKegnQf706LHwKY6jXa1Uh2gIVE26SI-O4gpiCnkil5i9rGGE255_Fu_szcrivBwqDdX5XSB66rkeBYjkU6j98U2GOxdXhaGa1yERkLmNV8uwaGzmqKDsGKMdYDrRgtv0WjClGfLiRV6F1M4kTm0Rv55adcPUhRGt6NV8P6AdWFy6GLnquarbWdsspvy4Cyi8QEF9IxoyTDDHTS1wTbZK0CswhShRBcd8kymnSm6eSm-LTdglst0O8BXuW8WHNKwFpuuKcVEIPcOeL7KC4UsgdwLnRQnEZH6gcYqAAJH-gaGNYMhO6ttchCeotdhZzBojvkG8hIblyPOiEAcXIE1nD2h95LlDyd "Activity_and_Usecase-1")
 
 Zur Umsetzung werden einige Klassen deklariert.
