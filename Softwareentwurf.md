@@ -8,3 +8,4 @@ Insgesamt lässt sich das Programm in mehrere Bestandteile gliedern:
 * Modelbuilder und Modelconsumption für Bilder
 * Eingabe von lokal gespeicherten Bildern (eines oder ein Ordner mit Bildern), Ausgabe der Kategorisierung in der Konsole oder csv-Datei, ggf. Sortierung der Bilder in Unterordner
 
+
