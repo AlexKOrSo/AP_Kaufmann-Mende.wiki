@@ -3,13 +3,15 @@ Das Modelltraining erfolgt im Entwicklungsprozess und wird mit ausgeliefert, kan
 
 Für das Training wird die AutoML-Funktionalität in der ML.NET-Erweiterung genutzt. Diese wählt automatisch den besten Algorithmus für das Training aus. 
 
-Insgesamt lässt sich das Programm in mehrere Bestandteile gliedern:
-* Bezug des Datasets aus einer Datenbank mit notwendigen Metadaten
-* Modelbuilder und Modelconsumption für Bilder
-* Eingabe von lokal gespeicherten Bildern (eines oder ein Ordner mit Bildern), Ausgabe der Kategorisierung in der Konsole oder csv-Datei, ggf. Sortierung der Bilder in Unterordner
-
+Insgesamt kann der User unterschiedliche Funktionalitäten nutzen:
+* Vorgegebene Bilder kategorisieren und die Ergebnisse in einer HTML-Datei ausgeben lassen
+* das Modell mittels AutoMl und einer bereits eingebunden Online-Datenbank neu trainieren
 
 ![Activity_and_Usecase-1](https://www.plantuml.com/plantuml/png/RP5BJiCm48RtFiKegnQf706LHwKY6jXa1Uh2gIVE26SI-O4gpiCnkil5i9rGGE255_Fu_szcrivBwqDdX5XSB66rkeBYjkU6j98U2GOxdXhaGa1yERkLmNV8uwaGzmqKDsGKMdYDrRgtv0WjClGfLiRV6F1M4kTm0Rv55adcPUhRGt6NV8P6AdWFy6GLnquarbWdsspvy4Cyi8QEF9IxoyTDDHTS1wTbZK0CswhShRBcd8kymnSm6eSm-LTdglst0O8BXuW8WHNKwFpuuKcVEIPcOeL7KC4UsgdwLnRQnEZH6gcYqAAJH-gaGNYMhO6ttchCeotdhZzBojvkG8hIblyPOiEAcXIE1nD2h95LlDyd "Activity_and_Usecase-1")
+
+Zur Umsetzung werden einige Klassen deklariert.
+1. Sollen Bilder kategorisiert werden, werden Details in einzelnen Instanzen der `CateogrizedIamge`-Klasse  abgelegt, die anschließend bewertet werden.
+2. Wird das Modell neu trainiert, wird für jede Kategorie eine Instanz von `Dataset` erzeugt, welche eine Kategorie sowie die einzelnen Image-IDs der Onlinedatenbank beinhaltet. Mittels statischer Methoden aus der AWSSDK werden die Bilder heruntergeladen, in Anlehung an das fertige Python-Script. Diese werden dann mittels der vom Visual-Studio-Modell-Builder erzeugten Klasse `ModelBuilder` genutzt, um ein neues Modell zu trainiern.
 
 ![Klassendiagramm](https://www.plantuml.com/plantuml/png/bLHDRzim3BtdLnWvsKWoO8STvWK1t2HT3SHTq0Iz5gp5fC9agP3aT5lH_pvQikFOJGhK1riY-VZnI3CNO4om00i6xUiWe6Uq1lkKBamS6AkvtBV25JoYwCap-9DQB4XQ2jK8dM7NpebkeS2EsEjsN3BlEpG8Ed_QE8l6CeeNFBTSIT1_frurzf-Pn-_HKhuNi2jkxBHZNbSRHjrhh-nnyBxapoF6FNwYmTiWzvoh5oaKi0max57NtByQ2vRdRm6hrOaGrroW2LqWLuptF1i_KxIsJYxj1HSLdk1jck-1RuCwgqmn55Sb5wn9QLA8kP8M_zWuo5RrqMkoNulbwk4wNItNoVQcqzZ9zYv9RnyMoJOvRp1oGROQk2JHcZ-Zu1B3Sy6YE4YNnl82hDBJb33Ix9GkKDSDdOF8Im4M2R3Z36MEAI7r0SJtRo6zIpIL3raI1Xu5JfagwJEBOd_ekTbOa0mqM-21GpLud_2XaHmu5iCeFYZEF1tBoWDfJWeyrZSER4r3DLZt75yeK7DibGr7fCJpR9m47Fr4cpmQ9KgBrLI66gaoVd2Nk6bzvmUdeyrAGQDJJSAyUl4Tpnq1rqemanoeyZrcIAZSXBbMnjo3k4D3g1uvhh5pga6e_HNzB5_cjJLdpg47JI_5gsFCEYLzc66JLU6_D3wb5HyOdZPd0uUwPUUwKmYdYrFRKZqkAj7TUqwz8fNFfTtaJrX0t3JINq_hSHprumOVZSLnAdwScuhbfQaulHxt3pK7zqhpVyZIWjhwEl0x6bdIhdYtzjjRjKawEtmo6OpwZiAeNIStssorLKeOydxSIskjSZIcDc-sMj_Dp3dFu3VM0-RMsBgpkW979aNhWuFXxJ2OJ8BXrs6Rmty0 "Klassendiagramm")
 
