@@ -14,7 +14,7 @@ Dies soll über folgenden Ablauf realisiert werden: Der Nutzer kann nach der Pr�
 ![Activity_and_Usecase-1](https://www.plantuml.com/plantuml/png/RP5BJiCm48RtFiKegnQf706LHwKY6jXa1Uh2gIVE26SI-O4gpiCnkil5i9rGGE255_Fu_szcrivBwqDdX5XSB66rkeBYjkU6j98U2GOxdXhaGa1yERkLmNV8uwaGzmqKDsGKMdYDrRgtv0WjClGfLiRV6F1M4kTm0Rv55adcPUhRGt6NV8P6AdWFy6GLnquarbWdsspvy4Cyi8QEF9IxoyTDDHTS1wTbZK0CswhShRBcd8kymnSm6eSm-LTdglst0O8BXuW8WHNKwFpuuKcVEIPcOeL7KC4UsgdwLnRQnEZH6gcYqAAJH-gaGNYMhO6ttchCeotdhZzBojvkG8hIblyPOiEAcXIE1nD2h95LlDyd "Activity_and_Usecase-1")
 
 Zur Umsetzung werden einige Klassen deklariert.
-1. Sollen Bilder kategorisiert werden, werden Details in einzelnen Instanzen der `CateogrizedIamge`-Klasse  abgelegt, die anschließend bewertet werden.
+1. Sollen Bilder kategorisiert werden, werden Details in einzelnen Instanzen der `CategorizedIamge`-Klasse  abgelegt, die anschließend bewertet werden.
 2. Wird das Modell neu trainiert, wird für jede Kategorie eine Instanz von `Dataset` erzeugt, welche eine Kategorie sowie die einzelnen Image-IDs der Onlinedatenbank beinhaltet. Mittels statischer Methoden aus der AWSSDK werden die Bilder heruntergeladen, in Anlehung an das fertige Python-Script. Diese werden dann mittels der vom Visual-Studio-Modell-Builder erzeugten Klasse `ModelBuilder` genutzt, um ein neues Modell zu trainiern.
 
 `ModelInput`, `ModelOutput`, `ConsumeModel` und `ModelBuilder` werden von Visual Studio Modell-Builder erstellt.
