@@ -55,7 +55,7 @@ in `imageIDs.csv` umbenannt werden. Die Ordnerstruktur sollte Abb.
 
 ![Ordnerstruktur für den Release-Build](https://github.com/AlexKOrSo/AP_Kaufmann-Mende/blob/main/Dokumentation/Bilder/Release.PNG)
 
-## Build von Sourcecode
+### Build von Sourcecode
 
 Die Quellcode ist über Github download verfügbar und kann über die
 `.Net-SDK` kompiliert werden. Die zusätzliche `.csv`-Datei ist analog
@@ -160,6 +160,13 @@ Die Download-API von AWS friert teilweise das Programm ein, in dem Falle
 muss das Programm neugestartet werden. Leider konnten dazu keine
 weiteren Information gefunden werden.
 
+# Umsetzung
+
+Die Programmierung erfolgte von Alexander Kaufmann und Robert Mende. Die
+Grundstruktur des Training des Tensorflow-Abschnittes stammt aus
+[Dokumentationsbeispiel](https://docs.microsoft.com/de-de/dotnet/machine-learning/tutorials/image-classification)
+von ML.Net
+
 # Links
 
   - Dokumentationsbeispiel ML.Net Bildklassifizierung:
@@ -175,3 +182,6 @@ weiteren Information gefunden werden.
 
   - neuronales Netz Inceptionv1
     <https://storage.googleapis.com/download.tensorflow.org/models/inception5h.zip>
+
+#Anhang
+![Klassendiagramm des finalen Programms](https://raw.githubusercontent.com/AlexKOrSo/AP_Kaufmann-Mende/main/Dokumentation/Bilder/Classdiagramm.png)
