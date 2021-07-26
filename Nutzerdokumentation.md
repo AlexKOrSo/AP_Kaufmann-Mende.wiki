@@ -53,7 +53,7 @@ muss die Datei auf eine Ebene mit der `.Index`-Datei kopiert werden und
 in `imageIDs.csv` umbenannt werden. Die Ordnerstruktur sollte Abb.
 [1](#fig:release) entsprechen. Das Programm ist nun einsatzbereit.
 
-![Ordnerstruktur für den Release-Build](Bilder/Release)
+![Ordnerstruktur für den Release-Build](Dokumentation/Bilder/Release.png)
 
 ## Build von Sourcecode
 
@@ -70,7 +70,7 @@ vorhandene `tensorflow_inception_graph.pb`-Datei im Ordner `TensorFlow`
 korumpiert sein, befindet sich im `zip`-Verzeichnis `inception5h.bac`
 ein Backup.
 
-![Ordnerstruktur des Projektes, fertig zum kompilieren](Bilder/github)
+![Ordnerstruktur des Projektes, fertig zum kompilieren](Dokumentation/Bilder/github.png)
 
 ### NuGet-Packages
 
