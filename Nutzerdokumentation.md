@@ -165,7 +165,7 @@ weiteren Information gefunden werden.
 Die Programmierung erfolgte von Alexander Kaufmann und Robert Mende. Die
 Grundstruktur des Training des Tensorflow-Abschnittes stammt aus
 [Dokumentationsbeispiel](https://docs.microsoft.com/de-de/dotnet/machine-learning/tutorials/image-classification)
-von ML.Net
+von ML.Net. Die einzelnen Funktionen sind mittels der integrierten XML-Dokumentation von Visual Studio kommentiert.  
 
 # Links
 
