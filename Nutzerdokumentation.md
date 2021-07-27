@@ -16,8 +16,8 @@ von ML.Net.
 Die Software kann prinzipiell zur Kategorisierung von Bildern der Typen
 .jpg und .png verwendet werden. Die Verwendung der mit der Software
 erzeugten Vorhersagemodelle ist jedoch nur mit ungelabelten Bildern
-sinnvoll, die tatsächlich zu einem der vorher trainierten Labels
-gehören. Dementsprechend führen beispielsweise Bilder von Fahrzeugen
+sinnvoll, die sich tatsächlich einem der vorher trainierten Labels
+zurordnen lassen. Dementsprechend führen beispielsweise Bilder von Fahrzeugen
 bei einem Modell, das zur Klassifizierung verschiedener Blumen trainiert
 wurde, zu willkürlichen Zuweisungen. Im Gegenzug kann die Software je
 nach Größe der Trainingsdaten, Unterschiedlichkeit zwischen den
