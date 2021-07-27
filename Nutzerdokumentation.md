@@ -191,4 +191,9 @@ von ML.Net. Die einzelnen Funktionen sind mittels der integrierten XML-Dokumenta
     <https://storage.googleapis.com/download.tensorflow.org/models/inception5h.zip>
 
 # Anhang
+## Screenshots des Trainings
+[Screenshot01](https://raw.githubusercontent.com/AlexKOrSo/AP_Kaufmann-Mende/main/Dokumentation/Bilder/programm02.PNG)
+[Screenshot01](https://raw.githubusercontent.com/AlexKOrSo/AP_Kaufmann-Mende/main/Dokumentation/Bilder/programm03.PNG)
+[Screenshot01](https://raw.githubusercontent.com/AlexKOrSo/AP_Kaufmann-Mende/main/Dokumentation/Bilder/programm05.PNG)
+[Screenshot01](https://raw.githubusercontent.com/AlexKOrSo/AP_Kaufmann-Mende/main/Dokumentation/Bilder/programm07.PNG)
 ![Klassendiagramm des finalen Programms](https://raw.githubusercontent.com/AlexKOrSo/AP_Kaufmann-Mende/main/Dokumentation/Bilder/Classdiagramm.png)
