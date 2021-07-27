@@ -77,7 +77,7 @@ ein Backup.
 Da zur Erstellung der Software Visual Studio 16.10.4 genutzt wurde, wird empfohlen, die Kompilierung des Quellcodes ebenfalls in jener IDE durchzuführen. In Visual Studio wird zunächst das Repository geklont. Daraufhin wird das geklonte Repository geöffnet und am rechten Bildschirmrand erscheint der Projektmappenexplorer. Durch einen Doppelklick auf **AP_Kaufmann-Mende.sln** wird die zugehörige Solution geöffnet. 
 Hier ist standardmäßig `Classes`als Startprojekt festgelegt. Da dies jedoch eine Klassenbibliothek darstellt, ist stattdessen `ConsoleApp`als Startprojekt festzulegen. Dies geschieht durch Rechtsklick auf das Projekt und anschließenden Klick auf die Fläche **Als Startprojekt festlegen**. Dies ist nachfolgend graphisch dargestellt: 
 
-![Festlegen von ConsoleApp als Startprojekt](https://raw.github.com/AlexKOrSo/AP_Kaufmann-Mende/blob/main/Dokumentation/Bilder/Startprojekt.PNG)
+![Festlegen von ConsoleApp als Startprojekt](https://raw.githubusercontent.com/AlexKOrSo/AP_Kaufmann-Mende/main/Dokumentation/Bilder/Startprojekt.png)
 
 ### NuGet-Packages
 
