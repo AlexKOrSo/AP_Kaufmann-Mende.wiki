@@ -79,6 +79,11 @@ Hier ist standardmäßig `Classes`als Startprojekt festgelegt. Da dies jedoch ei
 
 ![Festlegen von ConsoleApp als Startprojekt](https://raw.githubusercontent.com/AlexKOrSo/AP_Kaufmann-Mende/main/Dokumentation/Bilder/Startprojekt.png)
 
+Nun kann der Quellcode kompiliert werden. 
+Des Weiteren können, dank der Source-Code-Dokumentation mittels xml-Files, Informationen über Klassen und deren Member durch Bewegen des Cursors über das jeweilige Element erhalten werden: 
+
+![Informationen über Elemente mit IntelliSense](Dokumentation/Bilder/IntelliSense.png)
+
 ### NuGet-Packages
 
 Sämtliche benötigten NuGet-Packages werden in der Solution- bzw.
