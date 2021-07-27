@@ -82,7 +82,7 @@ Hier ist standardmäßig `Classes`als Startprojekt festgelegt. Da dies jedoch ei
 Nun kann der Quellcode kompiliert werden. 
 Des Weiteren können, dank der Source-Code-Dokumentation mittels xml-Files, Informationen über Klassen und deren Member durch Bewegen des Cursors über das jeweilige Element erhalten werden: 
 
-![Informationen über Elemente mit IntelliSense](Dokumentation/Bilder/IntelliSense.png)
+![Informationen über Elemente mit IntelliSense](https://github.com/AlexKOrSo/AP_Kaufmann-Mende/blob/main/Dokumentation/Bilder/IntelliSense.png)
 
 ### NuGet-Packages
 
